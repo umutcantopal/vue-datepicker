@@ -1,3 +1,25 @@
+> ## Turboard Fork Notice
+>
+> This is a **temporary internal fork** of [`@vuepic/vue-datepicker`](https://github.com/Vuepic/vue-datepicker),
+> published to the Turboard private registry as `@turboard/vuepic-vue-datepicker`.
+>
+> - **Upstream repository:** https://github.com/Vuepic/vue-datepicker
+> - **Turboard fork:** https://github.com/umutcantopal/vue-datepicker/tree/turboard-branch
+>
+> **Why this fork exists:** Two bugs were hitting Turboard production. Fixes were
+> submitted upstream as PRs but have not yet been released, so we're shipping them
+> internally in the meantime:
+> - [Issue #1260](https://github.com/Vuepic/vue-datepicker/issues/1260) — week-picker mode doesn't work properly with multi-dates prop
+> - [Issue #1263](https://github.com/Vuepic/vue-datepicker/issues/1263) — year filtering broken in month picker and quarter picker
+>
+> **Lifecycle:** Once Vuepic publishes a release containing both fixes,
+> Turboard should switch back to the upstream `@vuepic/vue-datepicker` package
+> and this fork should be deprecated/unpublished.
+>
+> Maintainer: umut.topal@turboard.com · Branch: `turboard-branch`
+>
+> ---
+
 ## @vuepic/vue-datepicker
 
 

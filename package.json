@@ -1,6 +1,6 @@
 {
-  "name": "@vuepic/vue-datepicker",
-  "version": "12.1.0",
+  "name": "@turboard/vuepic-vue-datepicker",
+  "version": "12.1.0-turboard.0",
   "description": "Datepicker component for Vue 3",
   "author": "Vuepic",
   "private": false,
@@ -96,7 +96,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Vuepic/vue-datepicker.git"
+    "url": "git+https://github.com/umutcantopal/vue-datepicker.git"
   },
   "bugs": {
     "url": "https://github.com/Vuepic/vue-datepicker/issues"
